@@ -9,7 +9,7 @@ description = "Show your real Google rating and reviews on WordPress or any webs
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "DigitalHulk" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["requests>=2.31", "google-auth>=2.20", "google-auth-oauthlib>=1.0"]
 keywords = ["google reviews", "google business profile", "google my business", "wordpress", "reviews widget", "local seo"]
 classifiers = [

@@ -9,7 +9,7 @@ No scraping. No paid widget. No Google calls when visitors load your page.
 [![CI](https://github.com/digitalhulk/google-reviews-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/digitalhulk/google-reviews-sync/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/digitalhulk/google-reviews-sync)](https://github.com/digitalhulk/google-reviews-sync/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![WordPress](https://img.shields.io/badge/WordPress-5.8%2B-21759b)
 [![Stars](https://img.shields.io/github/stars/digitalhulk/google-reviews-sync?style=social)](https://github.com/digitalhulk/google-reviews-sync/stargazers)
 
@@ -57,7 +57,7 @@ flowchart LR
 > **Before you start:** Google must approve Business Profile API access for your Cloud project.
 > It is free but takes a few days, so apply first: [docs/02-google-api-access.md](docs/02-google-api-access.md).
 
-**1. Install** (Python 3.9+)
+**1. Install** (Python 3.10+)
 ```bash
 pip install git+https://github.com/digitalhulk/google-reviews-sync
 ```
