@@ -1,0 +1,11 @@
+<!-- For a non-WordPress site: run `gbp-reviews-sync run --out reviews.json`,
+     upload reviews.json next to this page, and this block renders it. -->
+<div id="google-reviews"></div>
+<script>
+fetch('reviews.json').then(r => r.json()).then(d => {
+  const el = document.getElementById('google-reviews');
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  el.innerHTML = `<p><strong>${d.rating.toFixed(1)}</strong> ★ from ${d.count} Google reviews</p>` +
+    d.reviews.map(r => `<blockquote><p>${esc(r.text)}</p><footer>${esc(r.name)}, ${esc(r.date)} · ${'★'.repeat(r.stars)}</footer></blockquote>`).join('');
+});
+</script>

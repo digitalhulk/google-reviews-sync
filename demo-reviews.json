@@ -1,0 +1,13 @@
+{
+  "rating": 4.8,
+  "count": 312,
+  "updated": "14 Dec 2026",
+  "reviews": [
+    {"name": "Sample Customer A", "stars": 5, "date": "13 Dec 2026", "text": "Demo review: booked online, the driver arrived early and was really friendly. Would use again."},
+    {"name": "Sample Customer B", "stars": 5, "date": "11 Dec 2026", "text": "Demo review: clean car, fair price and a smooth trip to the airport. Highly recommended."},
+    {"name": "Sample Customer C", "stars": 5, "date": "9 Dec 2026", "text": "Demo review: quick replies, on time and very professional from start to finish."},
+    {"name": "Sample Customer D", "stars": 5, "date": "6 Dec 2026", "text": "Demo review: great service for our family trip, plenty of space for luggage."},
+    {"name": "Sample Customer E", "stars": 5, "date": "4 Dec 2026", "text": "Demo review: polite driver who helped with our bags. Easy booking process."},
+    {"name": "Sample Customer F", "stars": 5, "date": "1 Dec 2026", "text": "Demo review: reliable every single time. This is our go-to company now."}
+  ]
+}
